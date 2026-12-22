@@ -1,0 +1,6 @@
+{
+  "name": "shtosh calculator",
+  "description": "Official download website for shtosh calculator, a clean dark-themed Windows desktop calculator application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
